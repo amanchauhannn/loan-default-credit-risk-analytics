@@ -1,0 +1,21 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQLite generated DB (regenerate via notebook rather than committing binary)
+*.db
+
+# Tableau temp/log files
+*.tde
+*.hyper
+*.log
+Tableau_temp/
